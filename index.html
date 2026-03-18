@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Real Hotel | Salta</title>
+    <!-- Resource Hints for Performance -->
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1542314831-c6a4d14d8373?auto=format&fit=crop&w=1280&q=50&fm=webp" fetchpriority="high">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <h1>Casa Real</h1>
+            </a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home" data-i18n="nav-home">Home</a></li>
+                    <li><a href="habitaciones.html" data-i18n="nav-rooms">Habitaciones</a></li>
+                    <li><a href="#restaurante" data-i18n="nav-restaurant">Restaurante</a></li>
+                    <li><a href="#eventos" data-i18n="nav-events">Eventos</a></li>
+                </ul>
+            </nav>
+            <div class="lang-switcher">
+                <button class="lang-btn" id="lang-btn">
+                    <i class="fas fa-globe"></i> <span id="current-lang-text">ES</span> <i class="fas fa-chevron-down"></i>
+                </button>
+                <ul class="lang-dropdown" id="lang-dropdown">
+                    <li><a href="#" data-lang="es">🇪🇸 Español</a></li>
+                    <li><a href="#" data-lang="en">🇺🇸 English</a></li>
+                    <li><a href="#" data-lang="de">🇩🇪 Deutsch</a></li>
+                    <li><a href="#" data-lang="pt">🇧🇷 Português (Brasil)</a></li>
+                    <li><a href="#" data-lang="fr">🇫🇷 Français</a></li>
+                </ul>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero / Body Principal -->
+    <section id="home" class="hero">
+        <div class="hero-slider" id="hero-slider">
+            <!-- Hotel Slides -->
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1542314831-c6a4d14d8373?auto=format&fit=crop&w=1280&q=50&fm=webp');" fetchpriority="high">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <h2 class="hero-title reveal-up" data-i18n="hero-title">Bienvenidos a Casa Real</h2>
+                    <p class="hero-subtitle reveal-up delay-1" data-i18n="hero-subtitle" style="font-size: 1.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">Descubra un oasis de elegancia y confort en el corazón de Salta. Permítanos brindarle una experiencia inolvidable, donde cada detalle está pensado para su absoluto bienestar.</p>
+                </div>
+            </div>
+            <div class="slide" data-bg="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1280&q=50&fm=webp">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <h2 class="hero-title reveal-up" data-i18n="hero-title">Bienvenidos a Casa Real</h2>
+                    <p class="hero-subtitle reveal-up delay-1" data-i18n="hero-subtitle" style="font-size: 1.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">Descubra un oasis de elegancia y confort en el corazón de Salta. Permítanos brindarle una experiencia inolvidable, donde cada detalle está pensado para su absoluto bienestar.</p>
+                </div>
+            </div>
+            <div class="slide" data-bg="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1280&q=50&fm=webp">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <h2 class="hero-title reveal-up" data-i18n="hero-title">Bienvenidos a Casa Real</h2>
+                    <p class="hero-subtitle reveal-up delay-1" data-i18n="hero-subtitle" style="font-size: 1.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">Descubra un oasis de elegancia y confort en el corazón de Salta. Permítanos brindarle una experiencia inolvidable, donde cada detalle está pensado para su absoluto bienestar.</p>
+                </div>
+            </div>
+            <div class="slide" data-bg="https://images.unsplash.com/photo-1551882547-ff40c0d129df?auto=format&fit=crop&w=1280&q=50&fm=webp">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <h2 class="hero-title reveal-up" data-i18n="hero-title">Bienvenidos a Casa Real</h2>
+                    <p class="hero-subtitle reveal-up delay-1" data-i18n="hero-subtitle" style="font-size: 1.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">Descubra un oasis de elegancia y confort en el corazón de Salta. Permítanos brindarle una experiencia inolvidable, donde cada detalle está pensado para su absoluto bienestar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Engine -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-engine reveal-up">
+                <form action="#" class="booking-form">
+                    <div class="form-group">
+                        <label for="checkin" data-i18n="book-checkin">Llegada</label>
+                        <input type="date" id="checkin" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout" data-i18n="book-checkout">Salida</label>
+                        <input type="date" id="checkout" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="adults" data-i18n="book-adults">Adultos</label>
+                        <select id="adults">
+                            <option value="1" data-i18n="opt-adult">1 Adulto</option>
+                            <option value="2" data-i18n="opt-adults" selected>2 Adultos</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="children" data-i18n="book-children">Niños</label>
+                        <select id="children">
+                            <option value="0" selected>0</option>
+                        </select>
+                    </div>
+                    <div class="form-group btn-group">
+                        <button type="submit" class="btn-primary" data-i18n="book-btn">Reservar Ahora</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="habitaciones" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text reveal-left">
+                    <h2 class="section-title" data-i18n="about-title-1">Casa Real</h2>
+                    <p data-i18n="about-p1">Ubicado en un punto estratégico, a pocos pasos del centro comercial y financiero, del casco histórico y del famoso paseo Balcarce. Su bienestar y confort son nuestra prioridad. Negocio y placer se conjugan en un espacio moderno.</p>
+                    <p data-i18n="about-p2">Durante su estadía descubra la calidad de nuestro servicio, desde el exquisito y completo desayuno, hasta nuestro SPA. Casa Real Hotel, una empresa comprometida con el desarrollo sustentable, la cultura de la calidad y el compromiso hacia el cliente.</p>
+                    <p><strong data-i18n="about-p3">Nuestros servicios cuentan con Certificados de Normas de Calidad ISO 9001 / 14001 y Nivel Oro de Hoteles Más Verdes.</strong></p>
+                </div>
+                <!-- Hotel Exterior Image placeholder -->
+                <div class="about-image reveal-right">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=50&fm=webp" alt="Fachada Casa Real Hotel" loading="lazy" decoding="async">
+                        <div class="image-overlay-text" data-i18n="overlay-elegance">Elegancia y Confort</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-grid reverse-grid mt-5">
+                <div class="about-text reveal-right">
+                    <h2 class="section-title" data-i18n="about-title-2">Saber sobre</h2>
+                    <p data-i18n="about-p4">Su bienestar y confort son nuestra prioridad. Negocio y placer se conjugan en un espacio moderno. Durante su estadía descubra la calidad de nuestro servicio, desde el exquisito y completo desayuno, hasta nuestro SPA.</p>
+                    <a href="#" class="btn-outline" data-i18n="about-spa-btn">Descubrir Spa</a>
+                </div>
+                <!-- Spa Image placeholder -->
+                <div class="about-image reveal-left">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=50&fm=webp" alt="Spa Casa Real" loading="lazy" decoding="async">
+                        <div class="image-overlay-text" data-i18n="overlay-relaxation">Relajación Total</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Section -->
+    <section id="restaurante" class="restaurant-section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title text-center" data-i18n="res-title">Nuestro Restaurante</h2>
+                <p class="text-center" data-i18n="res-subtitle">Sabores que deleitan los sentidos con opciones gourmet y desayunos de primer nivel.</p>
+            </div>
+            <div class="venue-section">
+                <h3 class="venue-subtitle reveal-up text-center" data-i18n="venue-confiteria">CONFITERÍA Alfredo Cafe BAR</h3>
+                <div class="restaurant-gallery confiteria-gallery mt-3">
+                    <!-- Food 1 -->
+                    <div class="dish-card reveal-up">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=50&fm=webp" alt="Plato Gourmet" loading="lazy" decoding="async">
+                        <div class="dish-overlay">
+                            <h4 data-i18n="dish-lomo">Lomo al Malbec</h4>
+                        </div>
+                    </div>
+                    <!-- Food 2 -->
+                    <div class="dish-card reveal-up delay-1">
+                        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=600&q=50&fm=webp" alt="Pasta" loading="lazy" decoding="async">
+                        <div class="dish-overlay">
+                            <h4 data-i18n="dish-ravioles">Ravioles Artesanales</h4>
+                        </div>
+                    </div>
+                    <!-- Dessert 1 -->
+                    <div class="dish-card reveal-up delay-2">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=50&fm=webp" alt="Postre Volcán" loading="lazy" decoding="async">
+                        <div class="dish-overlay">
+                            <h4 data-i18n="dish-volcan">Volcán de Chocolate</h4>
+                        </div>
+                    </div>
+                    <!-- Dessert 2 -->
+                    <div class="dish-card reveal-up delay-3">
+                        <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=600&q=50&fm=webp" alt="Postre Tarta" loading="lazy" decoding="async">
+                        <div class="dish-overlay">
+                            <h4 data-i18n="dish-tarta">Tarta Frutal</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="venue-section mt-5">
+                <h3 class="venue-subtitle reveal-up text-center" data-i18n="venue-patio">PATIO CERVECERO</h3>
+                <div class="restaurant-gallery patio-gallery mt-3">
+                    <div class="dish-card reveal-up">
+                        <img src="https://images.unsplash.com/photo-1535958636474-b021ee887b13?auto=format&fit=crop&w=600&q=50&fm=webp" alt="Patio 1" loading="lazy" decoding="async">
+                        <div class="dish-overlay">
+                            <h4 data-i18n="dish-beer">Cerveza Artesanal</h4>
+                        </div>
+                    </div>
+                    <div class="dish-card reveal-up delay-1">
+                        <img src="https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=600&q=50&fm=webp" alt="Patio 2" loading="lazy" decoding="async">
+                        <div class="dish-overlay">
+                            <h4 data-i18n="dish-picada">Picadas Premium</h4>
+                        </div>
+                    </div>
+                    <div class="dish-card reveal-up delay-2">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=600&q=50&fm=webp" alt="Patio 3" loading="lazy" decoding="async">
+                        <div class="dish-overlay">
+                            <h4 data-i18n="dish-wine">Vinos Seleccionados</h4>
+                        </div>
+                    </div>
+                    <div class="dish-card reveal-up delay-3">
+                        <img src="https://images.unsplash.com/photo-1436018626274-89acd1d6ec9d?auto=format&fit=crop&w=600&q=50&fm=webp" alt="Patio 4" loading="lazy" decoding="async">
+                        <div class="dish-overlay">
+                            <h4 data-i18n="dish-relax">Ambiente Relajado</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>Casa Real</h2>
+                    <p data-i18n="foot-desc">Uniendo negocios y placer en la ciudad de Salta.</p>
+                </div>
+                <div class="footer-contact">
+                    <h3 data-i18n="foot-contact">Contacto</h3>
+                    <a href="https://maps.google.com/?q=Bartolome+Mitre+669,+Salta" target="_blank" class="contact-link">
+                        <i class="fas fa-map-marker-alt"></i> Bartolomé Mitre 669, Salta
+                    </a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=reservas@casarealsalta.com" target="_blank" class="contact-link">
+                        <i class="fas fa-envelope"></i> reservas@casarealsalta.com
+                    </a>
+                </div>
+                <div class="footer-social">
+                    <h3 data-i18n="foot-soc">Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-legal">
+                    <h3 data-i18n="foot-legal">Atención al Cliente</h3>
+                    <a href="#" class="btn-arrepentimiento" data-i18n="foot-btn">Botón de Arrepentimiento</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="foot-right">&copy; 2026 Casa Real Hotel. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/1234567890" target="_blank" class="floating-whatsapp" id="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <button class="scroll-to-top" id="scroll-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="translations.js"></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

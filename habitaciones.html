@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habitaciones | Casa Real Hotel</title>
+    <!-- Resource Hints for Performance -->
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1280&q=50&fm=webp" fetchpriority="high">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header scrolled" id="header" style="background-color: var(--header-bg); box-shadow: 0 2px 10px rgba(0,0,0,0.1); padding: 15px 0;">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <h1 style="color: #333;">Casa Real</h1>
+            </a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html#home" data-i18n="nav-home" style="color: #333;">Home</a></li>
+                    <li><a href="habitaciones.html" data-i18n="nav-rooms" style="color: #333;">Habitaciones</a></li>
+                    <li><a href="index.html#restaurante" data-i18n="nav-restaurant" style="color: #333;">Restaurante</a></li>
+                    <li><a href="index.html#eventos" data-i18n="nav-events" style="color: #333;">Eventos</a></li>
+                </ul>
+            </nav>
+            <div class="lang-switcher">
+                <button class="lang-btn" id="lang-btn" style="border-color: #ccc; color: #333;">
+                    <i class="fas fa-globe"></i> <span id="current-lang-text">ES</span> <i class="fas fa-chevron-down"></i>
+                </button>
+                <ul class="lang-dropdown" id="lang-dropdown">
+                    <li><a href="#" data-lang="es">🇪🇸 Español</a></li>
+                    <li><a href="#" data-lang="en">🇺🇸 English</a></li>
+                    <li><a href="#" data-lang="de">🇩🇪 Deutsch</a></li>
+                    <li><a href="#" data-lang="pt">🇧🇷 Português (Brasil)</a></li>
+                    <li><a href="#" data-lang="fr">🇫🇷 Français</a></li>
+                </ul>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" style="color: #333;">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Rooms Hero -->
+    <section class="rooms-hero">
+        <div class="container">
+            <h1 data-i18n="rooms-title">Nuestras Habitaciones</h1>
+        </div>
+    </section>
+
+    <!-- Rooms List -->
+    <section class="rooms-page">
+        <div class="container">
+            
+            <!-- Habitación Doble de Lujo Estandar -->
+            <div class="room-card">
+                <div class="room-image">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=50&fm=webp" alt="Habitación Doble de Lujo Estandar" loading="lazy" decoding="async">
+                </div>
+                <div class="room-details">
+                    <h2 class="room-title" data-i18n="room-luxury-double">Habitación Doble de Lujo Estandar</h2>
+                    <p class="room-desc" data-i18n="room-luxury-double-desc">Ideal para parejas o viajeros de negocios, esta habitación ofrece un equilibrio perfecto entre confort y elegancia con detalles modernos y cálidos, asegurando un descanso reparador.</p>
+                    <div class="room-amenities">
+                        <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                        <span class="amenity"><i class="fas fa-tv"></i> Smart TV</span>
+                        <span class="amenity"><i class="fas fa-snowflake"></i> Aire Acondicionado</span>
+                        <span class="amenity"><i class="fas fa-cube"></i> Frigobar</span>
+                    </div>
+                    <div class="room-actions">
+                        <a href="index.html#booking" class="btn-primary" data-i18n="room-book">Reservar</a>
+                        <a href="#" class="btn-secondary" data-i18n="room-more">Más información</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Habitación doble superior -->
+            <div class="room-card">
+                <div class="room-image">
+                    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=50&fm=webp" alt="Habitación Doble Superior" loading="lazy" decoding="async">
+                </div>
+                <div class="room-details">
+                    <h2 class="room-title" data-i18n="room-superior-double">Habitación Doble Superior</h2>
+                    <p class="room-desc" data-i18n="room-superior-double-desc">Disfrute de un mayor espacio y vistas panorámicas excepcionales de la ciudad. Perfecta para quienes buscan un plus de comodidad y diseño exclusivo durante su estadía en Salta.</p>
+                    <div class="room-amenities">
+                        <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                        <span class="amenity"><i class="fas fa-tv"></i> Smart TV 4K</span>
+                        <span class="amenity"><i class="fas fa-snowflake"></i> Aire Acondicionado</span>
+                        <span class="amenity"><i class="fas fa-cube"></i> Frigobar Premium</span>
+                    </div>
+                    <div class="room-actions">
+                        <a href="index.html#booking" class="btn-primary" data-i18n="room-book">Reservar</a>
+                        <a href="#" class="btn-secondary" data-i18n="room-more">Más información</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Habitación Junior Suite -->
+            <div class="room-card">
+                <div class="room-image">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=50&fm=webp" alt="Habitación Junior Suite" loading="lazy" decoding="async">
+                </div>
+                <div class="room-details">
+                    <h2 class="room-title" data-i18n="room-juniorsuite">Habitación Junior Suite</h2>
+                    <p class="room-desc" data-i18n="room-juniorsuite-desc">Un espacio de puro lujo y exclusividad con sala de estar integrada, diseño sofisticado y amenidades de primera clase. Diseñada para crear recuerdos y experiencias absolutamente inolvidables.</p>
+                    <div class="room-amenities">
+                        <span class="amenity"><i class="fas fa-wifi"></i> WiFi Alta Velocidad</span>
+                        <span class="amenity"><i class="fas fa-tv"></i> 2 Smart TVs</span>
+                        <span class="amenity"><i class="fas fa-snowflake"></i> Climatización</span>
+                        <span class="amenity"><i class="fas fa-cube"></i> Frigobar Completo</span>
+                    </div>
+                    <div class="room-actions">
+                        <a href="index.html#booking" class="btn-primary" data-i18n="room-book">Reservar</a>
+                        <a href="#" class="btn-secondary" data-i18n="room-more">Más información</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Habitación Family Plan -->
+            <div class="room-card">
+                <div class="room-image">
+                    <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=50&fm=webp" alt="Habitación Family Plan" loading="lazy" decoding="async">
+                </div>
+                <div class="room-details">
+                    <h2 class="room-title" data-i18n="room-family">Habitación Family Plan</h2>
+                    <p class="room-desc" data-i18n="room-family-desc">Especialmente diseñada pensando en la comodidad de toda la familia, ofrece amplitud superior y ambientes interconectados para compartir momentos únicos en un entorno sumamente acogedor.</p>
+                    <div class="room-amenities">
+                        <span class="amenity"><i class="fas fa-wifi"></i> WiFi Familiar</span>
+                        <span class="amenity"><i class="fas fa-tv"></i> TV con Streaming</span>
+                        <span class="amenity"><i class="fas fa-snowflake"></i> Aire Acondicionado</span>
+                        <span class="amenity"><i class="fas fa-cube"></i> Frigobar Familiar</span>
+                    </div>
+                    <div class="room-actions">
+                        <a href="index.html#booking" class="btn-primary" data-i18n="room-book">Reservar</a>
+                        <a href="#" class="btn-secondary" data-i18n="room-more">Más información</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Triple de Lujo Estandar -->
+            <div class="room-card">
+                <div class="room-image">
+                    <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=50&fm=webp" alt="Triple de Lujo Estandar" loading="lazy" decoding="async">
+                </div>
+                <div class="room-details">
+                    <h2 class="room-title" data-i18n="room-triple">Triple de Lujo Estandar</h2>
+                    <p class="room-desc" data-i18n="room-triple-desc">Perfecta para grupos pequeños de amigos o familias, contando con tres cómodas camas, gran luminosidad y todos los servicios esenciales para garantizar el mejor descanso después de un día de turismo.</p>
+                    <div class="room-amenities">
+                        <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                        <span class="amenity"><i class="fas fa-tv"></i> Smart TV</span>
+                        <span class="amenity"><i class="fas fa-snowflake"></i> Aire Acondicionado</span>
+                        <span class="amenity"><i class="fas fa-cube"></i> Frigobar</span>
+                    </div>
+                    <div class="room-actions">
+                        <a href="index.html#booking" class="btn-primary" data-i18n="room-book">Reservar</a>
+                        <a href="#" class="btn-secondary" data-i18n="room-more">Más información</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>Casa Real</h2>
+                    <p data-i18n="foot-desc">Uniendo negocios y placer en la ciudad de Salta.</p>
+                </div>
+                <div class="footer-contact">
+                    <h3 data-i18n="foot-contact">Contacto</h3>
+                    <a href="https://maps.google.com/?q=Bartolome+Mitre+669,+Salta" target="_blank" class="contact-link">
+                        <i class="fas fa-map-marker-alt"></i> Bartolomé Mitre 669, Salta
+                    </a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=reservas@casarealsalta.com" target="_blank" class="contact-link">
+                        <i class="fas fa-envelope"></i> reservas@casarealsalta.com
+                    </a>
+                </div>
+                <div class="footer-social">
+                    <h3 data-i18n="foot-soc">Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-legal">
+                    <h3 data-i18n="foot-legal">Atención al Cliente</h3>
+                    <a href="#" class="btn-arrepentimiento" data-i18n="foot-btn">Botón de Arrepentimiento</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="foot-right">&copy; 2026 Casa Real Hotel. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/1234567890" target="_blank" class="floating-whatsapp" id="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <button class="scroll-to-top" id="scroll-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="translations.js"></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
